@@ -1,0 +1,126 @@
+{
+  "brand": {
+    "name": "Truflux Technologies Private Limited",
+    "logo": "/logo.png",
+    "homeUrl": "https://www.trufluxtech.com",
+    "version": "1.0.1"
+  },
+  "navigation": [
+    {
+      "label": "Solutions",
+      "href": "#solutions"
+    },
+    {
+      "label": "Approach",
+      "href": "#approach"
+    },
+    {
+      "label": "Whitepapers",
+      "href": "#whitepapers"
+    },
+    {
+      "label": "Contact",
+      "href": "#lead-form"
+    }
+  ],
+  "hero": {
+    "eyebrow": "Technology with purpose",
+    "title": "Innovative, user-centric digital platforms for real-world impact.",
+    "subtitle": "Truflux Technologies creates practical, secure and scalable solutions that empower communities, improve operations and integrate technology into everyday workflows.",
+    "cta": {
+      "label": "Start a conversation",
+      "href": "#lead-form"
+    },
+    "secondaryCta": {
+      "label": "Explore solutions",
+      "href": "#solutions"
+    },
+    "card": {
+      "kicker": "Built for adoption",
+      "title": "Configurable by design",
+      "points": [
+        "Content managed through one JSON file",
+        "Lead capture stored in SQLite",
+        "Railway-ready Node + Python deployment"
+      ]
+    }
+  },
+  "sections": {
+    "solutions": {
+      "eyebrow": "Solutions",
+      "title": "Platforms that are simple to use and serious in execution",
+      "items": [
+        {
+          "title": "Biometric Identity Platforms",
+          "description": "Face ID, QR, verification flows and audit trails for public service, access control and citizen-scale workflows."
+        },
+        {
+          "title": "AI & Data Platforms",
+          "description": "Governed AI, model routing, analytics and automation systems designed for measurable business outcomes."
+        },
+        {
+          "title": "Enterprise Web Applications",
+          "description": "Configurable applications with clean UI, secure APIs, role-based workflows and cloud-ready architecture."
+        }
+      ]
+    },
+    "approach": {
+      "eyebrow": "Delivery approach",
+      "title": "From concept to controlled deployment",
+      "steps": [
+        {
+          "title": "Understand the operating problem",
+          "description": "Start with the workflow, user roles, risk points and success metrics before writing code."
+        },
+        {
+          "title": "Build configurable foundations",
+          "description": "Keep text, sections, whitepapers and form labels editable without touching the frontend code."
+        },
+        {
+          "title": "Deploy with discipline",
+          "description": "Package the app with Railway-friendly scripts, environment variables, SQLite storage and simple health checks."
+        }
+      ]
+    },
+    "whitepapers": {
+      "eyebrow": "Insights",
+      "title": "Leadership briefings and whitepapers",
+      "intro": "A curated knowledge hub for decision-makers looking at AI economics, data modernization, biometric platforms and enterprise technology execution.",
+      "items": [
+        {
+          "title": "Data Democratization: Executive Summary",
+          "summary": "A concise leadership briefing on trusted, accessible and governed data for enterprise decision-making."
+        },
+        {
+          "title": "Model Routing for Economically Viable AI",
+          "summary": "Why CIOs need architectural discipline to reduce AI cost while improving performance at scale."
+        },
+        {
+          "title": "Biometric Verification for Public Services",
+          "summary": "How face ID, QR and audit trails can reduce impersonation and improve service delivery."
+        }
+      ]
+    }
+  },
+  "leadForm": {
+    "title": "Request access or schedule a discussion",
+    "subtitle": "Share your details and the team can follow up with the right whitepaper, demo or proposal discussion.",
+    "successTitle": "Thank you. Your request has been received.",
+    "successMessage": "You can now share the relevant whitepaper page link or connect this form to an automated email workflow later.",
+    "labels": {
+      "name": "Name",
+      "email": "Email ID",
+      "phone": "Phone Number",
+      "linkedin": "LinkedIn Profile",
+      "industry": "Industry",
+      "jobTitle": "Job Title"
+    }
+  },
+  "footer": {
+    "note": "Secure, scalable and configurable technology solutions from Bengaluru.",
+    "email": "contact@trufluxtech.com",
+    "phone": "+91 9986422552",
+    "linkedin": "https://www.linkedin.com/company/trufluxtech/"
+  },
+  "version": "1.0.1"
+}
